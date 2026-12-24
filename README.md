@@ -58,36 +58,36 @@ Here are some ideas to get you started:
 
 ```yaml
 nome: Artur Papa
-localizado_em: Ipatinga, Minas Gerais
+localizado_em: São Paulo, São Paulo
 trabalho_atual: Desenvolvedor Full Stack
 educacao:
   [
     "Bacharelado em Ciência da Computação",
     "Curso de Data Science pela 365 Careers",
-    "Autoaprendizagem em DevOps e criação de conteúdo",
+    "Autoaprendizagem em finanças e criação de conteúdo",
     "Certificado de finanças e investimentos pela AUVP"  
   ]
-empresa: Vizus
+empresa: BTG Pactual
 
 campos_de_interesse:
   [
     "Desenvolvimento Web e Desktop",
     "Inteligência Artificial e relacionados",
     "Desenvolvimento Backend",
-    "DevOps",
+    "Finaças e mercado financeiro",
     "Desenvolvimento em nuvem"
   ]
 background_tecnico:
   [
     "Desenvolvedor Full Stack",
-    "Arquiteto de soluções em DevOps",
+    "Experiência como desenvolvedor no maior Banco da América Latina",
     "Machine Learning e visão computacional com Roboflow",
     "Soluções de problemas usando meta-heurística",
   ]
 
-aprendendo_atualmente: ["DevOps","CI/CD","Docker","Kubernets","Prometheus", "Grafana", "GO"]
-objetivos_2025: ["Criar 25+ projetos pessoais, ajudar a minha empresa e fazer freelances com DevOps e Desenvolvimento."]
-hobbies: ["Leitura", "Música", "Criação de conteúdo"]
+aprendendo_atualmente: ["Mercado Financeiro", "Docker", "Kubernets", "Agentes de IA", "OCI e desenvolvimento de infra em cloud"]
+objetivos_2027: ["Tirar certificações para o mercado financeiro, ler mais, produzir mais conteúdo sobre finanças e aprimorar habilidades de desenvolvimento em software."]
+hobbies: ["Leitura", "Estudo", "Criação de conteúdo"]
 ```
 
 <h2>🚀 &nbsp;Algumas tecnologias e ferramentas que usei e aprendi</h2>
